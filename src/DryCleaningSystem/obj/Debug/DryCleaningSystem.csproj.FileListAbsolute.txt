@@ -1,0 +1,14 @@
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\bin\Debug\DryCleaningSystem.exe.config
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\bin\Debug\DryCleaningSystem.exe
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\bin\Debug\DryCleaningSystem.pdb
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.csproj.AssemblyReference.cache
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.csproj.CoreCompileInputs.cache
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.exe
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.pdb
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.csproj.AssemblyReference.cache
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.csproj.CoreCompileInputs.cache
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.exe
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\obj\Debug\DryCleaningSystem.pdb
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\bin\Debug\DryCleaningSystem.exe.config
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\bin\Debug\DryCleaningSystem.exe
+C:\Users\Light Flight PC\Desktop\Курсовой проект Химчистка\Курсовой проект Химчистка\Курсовой проект Химчистка\src\DryCleaningSystem\bin\Debug\DryCleaningSystem.pdb

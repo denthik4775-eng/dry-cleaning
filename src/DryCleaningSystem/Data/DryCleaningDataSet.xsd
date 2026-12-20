@@ -1,0 +1,313 @@
+<?xml version="1.0" standalone="yes"?>
+<xs:schema id="DryCleaningDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+  <xs:element name="DryCleaningDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Branches">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="BranchId" msdata:ReadOnly="true" msdata:AutoIncrement="true" type="xs:int" />
+              <xs:element name="Name">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Address" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Phone" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Clients">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ClientId" msdata:ReadOnly="true" msdata:AutoIncrement="true" type="xs:int" />
+              <xs:element name="LastName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FirstName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="MiddleName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Phone" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="IsRegular" type="xs:boolean" />
+              <xs:element name="CreatedAt" type="xs:dateTime" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ServiceTypes">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ServiceTypeId" msdata:ReadOnly="true" msdata:AutoIncrement="true" type="xs:int" />
+              <xs:element name="Name">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ServiceKind">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BasePrice" type="xs:decimal" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="ComplexityRates">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="ComplexityRateId" type="xs:unsignedByte" />
+              <xs:element name="Name">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RatePercent" type="xs:decimal" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="UrgencyRates">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="UrgencyRateId" type="xs:unsignedByte" />
+              <xs:element name="Name">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="RatePercent" type="xs:decimal" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Users">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="UserId" msdata:ReadOnly="true" msdata:AutoIncrement="true" type="xs:int" />
+              <xs:element name="Login">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="PasswordHash">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="64" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Role">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="FullName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BranchId" type="xs:int" minOccurs="0" />
+              <xs:element name="IsActive" type="xs:boolean" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_OrderDetails">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="OrderId" type="xs:int" />
+              <xs:element name="ClientId" type="xs:int" />
+              <xs:element name="ClientFIO" msdata:ReadOnly="true" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="152" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Phone" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="IsRegular" type="xs:boolean" />
+              <xs:element name="ServiceTypeId" type="xs:int" />
+              <xs:element name="ServiceName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ServiceKind">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BranchId" type="xs:int" />
+              <xs:element name="BranchName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AcceptedAt" type="xs:dateTime" />
+              <xs:element name="PlannedReturnAt" type="xs:dateTime" />
+              <xs:element name="ReturnedAt" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Status">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemDescription">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="200" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="BasePrice" type="xs:decimal" />
+              <xs:element name="ComplexityPercent" type="xs:decimal" />
+              <xs:element name="UrgencyPercent" type="xs:decimal" />
+              <xs:element name="DiscountPercent" type="xs:decimal" />
+              <xs:element name="TotalPrice" type="xs:decimal" />
+              <xs:element name="ComplexityName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="UrgencyName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="CreatedByUserId" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="vw_BranchStatistics">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="BranchId" type="xs:int" />
+              <xs:element name="BranchName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="OrdersCount" type="xs:int" minOccurs="0" />
+              <xs:element name="IssuedCount" type="xs:int" minOccurs="0" />
+              <xs:element name="Revenue" type="xs:decimal" minOccurs="0" />
+              <xs:element name="AverageCheck" msdata:ReadOnly="true" type="xs:decimal" minOccurs="0" />
+              <xs:element name="RegularClients" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//Branches" />
+      <xs:field xpath="BranchId" />
+    </xs:unique>
+    <xs:unique name="Clients_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//Clients" />
+      <xs:field xpath="ClientId" />
+    </xs:unique>
+    <xs:unique name="ServiceTypes_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//ServiceTypes" />
+      <xs:field xpath="ServiceTypeId" />
+    </xs:unique>
+    <xs:unique name="ComplexityRates_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//ComplexityRates" />
+      <xs:field xpath="ComplexityRateId" />
+    </xs:unique>
+    <xs:unique name="UrgencyRates_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//UrgencyRates" />
+      <xs:field xpath="UrgencyRateId" />
+    </xs:unique>
+    <xs:unique name="Users_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//Users" />
+      <xs:field xpath="UserId" />
+    </xs:unique>
+    <xs:unique name="vw_OrderDetails_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//vw_OrderDetails" />
+      <xs:field xpath="OrderId" />
+    </xs:unique>
+    <xs:unique name="vw_BranchStatistics_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//vw_BranchStatistics" />
+      <xs:field xpath="BranchId" />
+    </xs:unique>
+    <xs:keyref name="FK_Orders_ServiceTypes" refer="ServiceTypes_Constraint1">
+      <xs:selector xpath=".//vw_OrderDetails" />
+      <xs:field xpath="ServiceTypeId" />
+    </xs:keyref>
+    <xs:keyref name="FK_Orders_Branches" refer="Constraint1">
+      <xs:selector xpath=".//vw_OrderDetails" />
+      <xs:field xpath="BranchId" />
+    </xs:keyref>
+    <xs:keyref name="FK_Orders_Clients" refer="Clients_Constraint1">
+      <xs:selector xpath=".//vw_OrderDetails" />
+      <xs:field xpath="ClientId" />
+    </xs:keyref>
+    <xs:keyref name="FK_Users_Branches" refer="Constraint1">
+      <xs:selector xpath=".//Users" />
+      <xs:field xpath="BranchId" />
+    </xs:keyref>
+  </xs:element>
+</xs:schema>
