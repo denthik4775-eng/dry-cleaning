@@ -18,7 +18,7 @@
 ## Технологии
 
 - C# (.NET Framework 4.8), Windows Forms;
-- Microsoft SQL Server 2019/2022, язык T-SQL;
+- Microsoft SQL Server 2019/2022;
 - ADO.NET: типизированный DataSet, SqlDataAdapter, параметризованные команды;
 - хэширование паролей SHA-256.
 
